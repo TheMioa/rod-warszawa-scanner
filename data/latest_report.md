@@ -6,7 +6,7 @@ _No new confirmed listings for Mokotów or Ochota._
 
 ## 2. Price Drops on Previously Seen Listings
 
-_No price drops on previously seen listings._
+- **[OCHOTA]** (ROD Fort Szczęśliwice) [Działka ROD Fort Szczęśliwice 420 m² | domek 35 m² | Warszawa Ochota  Cena: 265 000 zł](https://www.olx.pl/d/oferta/dzialka-rod-fort-szczesliwice-420-m-domek-35-m-warszawa-ochota-cena-265-000-zl-CID3-ID1dpxqA.html) — **265,000 PLN -> 259,000 PLN (-2.3%)** | 617 PLN/m² | source: `olx`
 
 ## 3. Unassigned Warsaw Listings (Verify if Mokotów/Ochota)
 
@@ -16,8 +16,8 @@ _No unassigned Warsaw listings._
 ### Run Statistics
 
 - **Sources scanned:** gratka, olx, otodom, sprzedajemy
-- **Total scanned:** 203
+- **Total scanned:** 206
 - **New count:** 0 (Confirmed Mokotów/Ochota: 0, Unassigned Warsaw: 0)
-- **Price drops:** 0
+- **Price drops:** 1
 - **Warnings:** 1
   - ⚠️ ai_enrich: github_models enrichment failed (GitHub Models API call failed: <urlopen error [Errno -2] Name or service not known>); falling back to keyword matcher
