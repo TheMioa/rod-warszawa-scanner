@@ -16,7 +16,7 @@ _No unassigned Warsaw listings._
 ### Run Statistics
 
 - **Sources scanned:** gratka, olx, otodom, sprzedajemy
-- **Total scanned:** 205
+- **Total scanned:** 203
 - **New count:** 0 (Confirmed Mokotów/Ochota: 0, Unassigned Warsaw: 0)
 - **Price drops:** 0
 - **Warnings:** 1
