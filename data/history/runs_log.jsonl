@@ -69,3 +69,4 @@
 {"timestamp": "2026-12-09T23:47:49.886153+00:00", "mode": "digest", "total_scanned": 206, "new_count": 0, "price_drops_count": 1, "sources_scanned": ["gratka", "olx", "otodom", "sprzedajemy"], "warnings_count": 1}
 {"timestamp": "2026-12-10T09:07:58.099860+00:00", "mode": "scan-only", "total_scanned": 189, "new_count": 0, "price_drops_count": 0, "sources_scanned": ["gratka", "olx", "otodom", "sprzedajemy"], "warnings_count": 1}
 {"timestamp": "2026-12-11T02:12:48.868460+00:00", "mode": "digest", "total_scanned": 187, "new_count": 1, "price_drops_count": 0, "sources_scanned": ["gratka", "olx", "otodom", "sprzedajemy"], "warnings_count": 1}
+{"timestamp": "2026-12-11T07:24:07.620750+00:00", "mode": "scan-only", "total_scanned": 187, "new_count": 0, "price_drops_count": 1, "sources_scanned": ["gratka", "olx", "otodom", "sprzedajemy"], "warnings_count": 1}

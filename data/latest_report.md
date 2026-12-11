@@ -2,11 +2,11 @@
 
 ## 1. Confirmed Mokotów & Ochota ROD Listings
 
-- **[MOKOTÓW]** [- 10 % ZIMĄ Domek 7x4 letniskowy z altaną ogrodowy gospodarczy narzędziowy na działkę rod KOMPLEKSOWO](https://www.olx.pl/d/oferta/10-zima-domek-7x4-letniskowy-z-altana-ogrodowy-gospodarczy-narzedziowy-na-dzialke-rod-kompleksowo-CID628-ID1dF1S8.html) — 15,900 PLN | source: `olx` | loc: Warszawa, Mokotów _(match: Matched Mokotów location/street 'mokotow')_
+_No new confirmed listings for Mokotów or Ochota._
 
 ## 2. Price Drops on Previously Seen Listings
 
-_No price drops on previously seen listings._
+- **[OCHOTA]** (ROD im. Żwirki i Wigury) [Pięknie Zagospodarowany ROD (300m2) z Domkiem (26m2/5m wys.) !!!](https://www.olx.pl/d/oferta/pieknie-zagospodarowany-rod-300m2-z-domkiem-26m2-5m-wys-CID3-ID19lLVx.html) — **72,900 PLN -> 71,900 PLN (-1.4%)** | 240 PLN/m² | source: `olx`
 
 ## 3. Unassigned Warsaw Listings (Verify if Mokotów/Ochota)
 
@@ -17,7 +17,7 @@ _No unassigned Warsaw listings._
 
 - **Sources scanned:** gratka, olx, otodom, sprzedajemy
 - **Total scanned:** 187
-- **New count:** 1 (Confirmed Mokotów/Ochota: 1, Unassigned Warsaw: 0)
-- **Price drops:** 0
+- **New count:** 0 (Confirmed Mokotów/Ochota: 0, Unassigned Warsaw: 0)
+- **Price drops:** 1
 - **Warnings:** 1
   - ⚠️ ai_enrich: github_models enrichment failed (GitHub Models API call failed: <urlopen error [Errno -2] Name or service not known>); falling back to keyword matcher
